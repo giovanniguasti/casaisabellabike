@@ -15,6 +15,9 @@
   const photoContainer = document.createElement('div');
   photoContainer.id = 'route-photo'; photoContainer.hidden = true;
   layout.after(controlsContainer, photoContainer);
+  const videoSection = document.createElement('section'); videoSection.className = 'route-video'; videoSection.hidden = true;
+  const videoTitle = document.createElement('h3'), video = document.createElement('video');
+  video.controls = true; video.preload = 'none'; video.playsInline = true; videoSection.append(videoTitle, video); photoContainer.after(videoSection);
   let speedScale = null, filter = 'all', selected = null, map = null, line = null, start = null, end = null, marker = null, accuracy = null, watch = null, lastAccuracy = null, statusKey = '', loadVersion = 0, profile = null, film = null;
   const lang = () => document.documentElement.lang === 'en' ? 'en' : 'it';
   const t = key => copy[lang()][key];
@@ -49,11 +52,14 @@
     if (end) end.bindTooltip(t('end'), {permanent:true, direction:'top'}).getElement()?.setAttribute('aria-label', t('end'));
     if (statusKey) status(statusKey);
     renderSpeedLegend();
+    videoTitle.textContent = lang() === 'it' ? 'Video del percorso' : 'Route video'; video.setAttribute('aria-label', videoTitle.textContent);
     if (profile) profile.translate();
     if (film) film.translate();
   }
   async function select(route) {
     selected = route; const version = ++loadVersion;
+    video.pause(); video.removeAttribute('src'); video.load(); videoSection.hidden = !route.video;
+    if (route.video) { video.src = route.video; video.setAttribute('aria-label', lang() === 'it' ? 'Video del percorso' : 'Route video'); }
     speedScale = null; renderSpeedLegend();
     stopWatch(); if (profile) { profile.destroy(); profile = null; } if (film) { film.destroy(); film = null; } status(''); $('route-detail').hidden = false; $('detail-title').textContent = route.number + ' · ' + route.name; $('download').href = route.gpx; render();
     $('route-detail').scrollIntoView({behavior:'smooth', block:'start'}); $('map-status').textContent = t('loading');

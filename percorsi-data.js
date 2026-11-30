@@ -14,5 +14,11 @@ const ROUTES = [
       {distanceM: 3728, src: 'images/percorsi/02-img-2066.webp', width: 1080, height: 1440, alt: {it: 'Torre in pietra vista tra i rami.', en: 'Stone tower seen through branches.'}, caption: {it: 'La torre tra i rami', en: 'The tower through the branches'}},
       {distanceM: 3776, src: 'images/percorsi/02-img-2067.webp', width: 1080, height: 1440, alt: {it: 'Una torre in pietra sotto il cielo nuvoloso.', en: 'A stone tower under a cloudy sky.'}, caption: {it: 'Una torre in pietra', en: 'A stone tower'}}] },
   { number: '03', id: 'teccognano', name: 'Teccognano', category: 'walk', distance: '9,9', gpx: 'percorsi/03-teccognano.gpx', speed: 'percorsi/03-velocita.json', photos: [] },
-  { number: '04', id: 'via-romana', name: 'Via Romana', category: 'walk', distance: '10,4', gpx: 'percorsi/04-via-romana.gpx', speed: 'percorsi/04-velocita.json', photos: [] }
+  { number: '04', id: 'via-romana', name: 'Via Romana', category: 'walk', distance: '10,4', gpx: 'percorsi/04-via-romana.gpx', speed: 'percorsi/04-velocita.json', photos: [] },
+  { number: '05', id: 'sant-angelo', name: "Sant'Angelo", category: 'walk', distance: '4,9', gpx: 'percorsi/05-sant-angelo.gpx', speed: 'percorsi/05-velocita.json',
+    video: 'images/percorsi/05-sant-angelo/nwct3775.mp4',
+    photos: [
+      {distanceM: 2491, src: 'images/percorsi/05-sant-angelo/img_7596.webp', width: 1080, height: 1440, alt: {it: 'Facciata di una chiesa in pietra.', en: 'Facade of a stone church.'}, caption: {it: 'La chiesa in pietra', en: 'The stone church'}},
+      {distanceM: 2546, src: 'images/percorsi/05-sant-angelo/img_7599.webp', width: 1440, height: 1080, alt: {it: 'Chiesa in pietra vista di lato, accanto a un grande albero.', en: 'Side view of a stone church beside a large tree.'}, caption: {it: 'La chiesa e il grande albero', en: 'The church and the large tree'}}
+    ] }
      ];

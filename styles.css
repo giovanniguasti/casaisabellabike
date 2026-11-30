@@ -179,3 +179,6 @@ footer { padding: 1.5rem; text-align: center; background: var(--green); color: v
 .film-map-controls button { display: grid; place-items: center; width: 42px; height: 42px; padding: 9px; border: 1px solid #526052; border-radius: 6px; background: white; color: #263d2c; box-shadow: 0 1px 5px #0005; cursor: pointer; }
 .film-map-controls button:disabled { opacity: .55; cursor: default; }
 .film-map-controls svg { display: block; width: 22px; height: 22px; fill: currentColor; }
+
+.route-video { margin: 2rem 0; }
+.route-video video { display: block; width: 100%; max-width: 800px; height: auto; background: #222; }
