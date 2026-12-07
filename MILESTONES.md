@@ -143,6 +143,7 @@ Stato: OBIETTIVO APPROVATO da Giovanni il 15 novembre 2026; materiali e dettagli
 
 Riutilizzare nella pagina Ospitalità il tavolo dei ricordi abbinato al rullino, già funzionante per la raccolta, per presentare camere e appartamenti. Il visitatore deve riconoscere chiaramente quali ambienti appartengono a ciascun alloggio.
 
+- [ ] Dopo l’arrivo e il montaggio delle tende, scattare le foto di camere e appartamenti da usare nella pagina Ospitalità.
 - [ ] Raccogliere le fotografie originali e concordare nomi e raggruppamenti per appartamento; eventuali camere e spazi comuni identificati senza ambiguità.
 - [ ] Confermare brevi descrizioni e didascalie IT/EN, senza dedurre capienza, dotazioni o servizi dalle sole foto.
 - [ ] Definire la selezione e le immagini pubblicabili con Giovanni.
