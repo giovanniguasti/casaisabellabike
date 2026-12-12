@@ -210,12 +210,12 @@ Questa milestone pianifica il lavoro futuro; non autorizza ancora modifiche appl
 
 ## M3.4 — Accesso diretto ai percorsi
 
-Stato: OBIETTIVO APPROVATO da Giovanni il 7 dicembre 2026; implementazione da avviare con incarico separato.
+Stato: OBIETTIVO APPROVATO da Giovanni il 7 dicembre 2026; implementazione su dev il 12 dicembre 2026. Verifica su dispositivi fisici e approvazione finale aperte.
 
-- [ ] Nel menu principale sostituire «Bicicletta e territorio» con «Percorsi», con collegamento diretto al catalogo.
-- [ ] In home affiancare a «Contattaci» il pulsante «Scopri le passeggiate», con collegamento al catalogo e filtro «Passeggiate» già attivo all’apertura.
-- [ ] Mantenere «Bicicletta e territorio» raggiungibile dalla sua scheda in home.
-- [ ] Verificare su desktop e mobile, in IT/EN, che dalla home si arrivi alla mappa e al link GPX in due tocchi: «Scopri le passeggiate», poi «Apri scheda».
+- [x] Nel menu principale sostituire «Bicicletta e territorio» con «Percorsi», con collegamento diretto al catalogo.
+- [x] In home affiancare a «Contattaci» il pulsante «Scopri le passeggiate», con collegamento al catalogo e filtro «Passeggiate» già attivo all’apertura.
+- [x] Mantenere «Bicicletta e territorio» raggiungibile dalla sua scheda in home.
+- [x] Verificare su desktop e mobile, in IT/EN, che dalla home si arrivi alla mappa e al link GPX in due tocchi: «Scopri le passeggiate», poi «Apri scheda».
 
 ## M4 — Visibilità e SEO
 

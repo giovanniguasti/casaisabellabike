@@ -18,7 +18,10 @@
   const videoSection = document.createElement('section'); videoSection.className = 'route-video'; videoSection.hidden = true;
   const videoTitle = document.createElement('h3'), video = document.createElement('video');
   video.controls = true; video.preload = 'none'; video.playsInline = true; videoSection.append(videoTitle, video); photoContainer.after(videoSection);
-  let speedScale = null, filter = 'all', selected = null, map = null, line = null, start = null, end = null, marker = null, accuracy = null, watch = null, lastAccuracy = null, statusKey = '', loadVersion = 0, profile = null, film = null;
+  const filters = document.querySelectorAll('[data-filter]');
+  const requested = new URLSearchParams(location.search).get('filter');
+  let filter = Array.from(filters).some(b => b.dataset.filter === requested) ? requested : 'all';
+  let speedScale = null, selected = null, map = null, line = null, start = null, end = null, marker = null, accuracy = null, watch = null, lastAccuracy = null, statusKey = '', loadVersion = 0, profile = null, film = null;
   const lang = () => document.documentElement.lang === 'en' ? 'en' : 'it';
   const t = key => copy[lang()][key];
   function status(key) { statusKey = key; $('location-status').textContent = key === 'accuracy' ? t(key).replace('{n}', Math.round(lastAccuracy)) : (key ? t(key) : ''); }
@@ -38,6 +41,7 @@
   }
   function render() {
     const list = $('route-list'); list.replaceChildren();
+    filters.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === filter)));
     const visible = ROUTES.filter(r => filter === 'all' || r.category === filter);
     $('empty').hidden = visible.length > 0;
     visible.forEach(r => {
@@ -101,7 +105,10 @@
       film = createRouteFilm(route, points, lang, validSpeed ? speed : null, distance => profile?.seek(distance, false), mapPanel, speedLegend);
     } catch (_) { $('map-status').textContent = t('mapError'); }
   }
-  document.querySelectorAll('[data-filter]').forEach(b => b.addEventListener('click', () => { filter = b.dataset.filter; document.querySelectorAll('[data-filter]').forEach(x => x.setAttribute('aria-pressed', String(x === b))); render(); }));
+  filters.forEach(button => button.addEventListener('click', () => {
+    filter = button.dataset.filter;
+    render();
+  }));
   $('locate').addEventListener('click', () => {
     if (!navigator.geolocation) { status('unsupported'); return; }
     if (!map || !line) { $('map-status').textContent = t('mapError'); return; }

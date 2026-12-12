@@ -290,3 +290,11 @@ Questo esito aggiorna gli stati di anteprima riportati nelle sezioni precedenti.
 Aggiunta la passeggiata 04 · Via Romana dal file locale `gpx/activity_25207579090.gpx`: un segmento, 9.691 punti e circa 10,4 km. La copia `percorsi/04-via-romana.gpx` conserva coordinate e quote, senza orari, estensioni o sensori. La mappa e il download condividono questa copia; l'originale resta locale.
 
 La colorazione usa `percorsi/04-velocita.json`, con velocità stimate su una finestra di circa 50 m e scala relativa da 3,2 a 6,3 km/h, basata sui percentili 10 e 90 ponderati per distanza. Intervalli con tempi mancanti, non crescenti, lacune oltre 30 secondi o stime oltre 20 km/h sono indicati come non disponibili. Verificati il confronto di tutti i punti e delle quote con l'originale e la copertura degli intervalli di velocità. Le stime possono risentire delle soste e del GPS. La modifica è locale; non è stata pubblicata né verificata in browser.
+
+## M3.4 — Accesso diretto ai percorsi, 12 dicembre 2026
+
+Integrato main (6be31bb) in dev (fb561b0) con cb5141c, inclusi i materiali della passeggiata 06. Verificata via API la sorgente Pages main, cartella radice.
+
+Menu «Percorsi» sulle sei pagine. In home «Scopri le passeggiate» apre percorsi.html?filter=walk nella lingua scelta. La scheda «Bicicletta e territorio» conserva il suo collegamento.
+
+Test Chromium con Playwright a 1366 px e mobile emulato touch a 390 px, IT/EN. Verificati filtro attivo, sei schede, apertura in due tocchi della 06 con traccia Leaflet e link GPX corrispondente, ritorno a «Tutti» dal menu. Risorse locali, senza tessere cartografiche esterne. Da verificare su dispositivi fisici. Nessuna pubblicazione.

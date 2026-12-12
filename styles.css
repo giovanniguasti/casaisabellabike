@@ -26,6 +26,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--green); outline
 .lang-switch button { appearance: none; min-width: 44px; min-height: 44px; border: none; border-radius: 999px; background: transparent; color: var(--white); font: inherit; font-size: 0.9rem; cursor: pointer; }
 .lang-switch button[aria-pressed="true"] { background: var(--white); color: var(--green); }
 .home-hero { min-height: 490px; min-height: min(70vh, 680px); display: flex; align-items: center; justify-content: center; padding: 4rem 1.5rem; text-align: center; color: var(--white); background: linear-gradient(rgba(47,79,58,0.55), rgba(47,79,58,0.65)), url("images/hero003.jpg") center / cover; }
+.hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
 .hero-copy { max-width: 800px; }
 .eyebrow { font: 0.9rem/1.6 Arial, sans-serif; letter-spacing: 0.08em; margin-bottom: 0.8rem; }
 .hero-copy h1 { font-size: clamp(2.8rem, 6vw, 5rem); line-height: 1.05; margin-bottom: 1.5rem; }
