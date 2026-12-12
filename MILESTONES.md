@@ -219,13 +219,13 @@ Stato: OBIETTIVO APPROVATO da Giovanni il 7 dicembre 2026; implementazione su de
 
 ## M4 — Visibilità e SEO
 
-Stato: OBIETTIVO E PRIORITÀ APPROVATI. Implementazione da avviare con Codex su `dev`.
+Stato: OBIETTIVO E PRIORITÀ APPROVATI. M4.1 completata su `dev`. M4.2 da concordare.
 
 ### M4.1 — Verifica iniziale e sitemap
 
-- [ ] Verificare per ogni pagina pubblica link interni, indicizzabilità, titoli, descrizioni, gerarchia dei contenuti e URL canonico.
-- [ ] Aggiungere `sitemap.xml` con gli URL canonici delle pagine pubbliche effettive. Verificare se serve `robots.txt` e, se presente, che non blocchi le pagine da indicizzare e indichi la sitemap.
-- [ ] Documentare le verifiche e preparare le istruzioni per verificare il dominio in Google Search Console, inviare la sitemap dopo la pubblicazione e controllare Home, Ospitalità e Percorsi con Controllo URL. L'accesso e le modifiche a servizi esterni richiedono un incarico specifico.
+- [x] Verificare per ogni pagina pubblica link interni, indicizzabilità, titoli, descrizioni, gerarchia dei contenuti e URL canonico.
+- [x] Aggiungere `sitemap.xml` con gli URL canonici delle pagine pubbliche effettive. Verificare se serve `robots.txt` e, se presente, che non blocchi le pagine da indicizzare e indichi la sitemap.
+- [x] Documentare le verifiche e preparare le istruzioni per verificare il dominio in Google Search Console, inviare la sitemap dopo la pubblicazione e controllare Home, Ospitalità e Percorsi con Controllo URL. L'accesso e le modifiche a servizi esterni richiedono un incarico specifico.
 
 ### M4.2 — Schede dei percorsi riconoscibili e condivisibili
 
@@ -243,7 +243,7 @@ Stato: OBIETTIVO E PRIORITÀ APPROVATI. Implementazione da avviare con Codex su 
 - [ ] Verificare in Search Console copertura, impressioni e clic sulle pagine principali. Distinguere ricerche sul nome Casa Isabella Bike da ricerche come «passeggiate a Cortona», «percorsi MTB Cortona» e quelle legate all'ospitalità.
 - [ ] Valutare nel tempo visite pertinenti e richieste di informazioni, senza introdurre automaticamente altri servizi di analisi.
 
-**Prossimo incarico per Codex:** partire da M4.1. Presentare il riepilogo della verifica, i file proposti e i passi da completare in Search Console dopo il rilascio. La pubblicazione richiede autorizzazione separata.
+**M4.1 completata su dev il 12 dicembre 2026.** Verifiche e istruzioni per Search Console in CODEX-GPT.md. La pubblicazione richiede autorizzazione separata.
 
 ## M5 — Qualità, rilascio e manutenzione
 
@@ -280,7 +280,7 @@ Versione precedente: `pre-usability-test-20261115-e1363d6` → `e1363d6c3cd40cd0
 
 Il 22 novembre 2026 GitHub Pages ha completato con successo il deploy del commit `89ae00d9218b2a0d589501ffd79364d1eb072153`. Il rilascio comprende il catalogo, i profili interattivi e il Play, la foto del percorso 01, il percorso **02 · Le Corchie** (7,8 km, sette foto), la galleria di miniature, mappa e profilo affiancati su desktop e la colorazione per velocità di entrambe le passeggiate. Verifiche funzionali precedenti al rilascio: Chrome desktop e mobile emulato. Il deploy è confermato da GitHub Actions; la prova diretta del dominio pubblico e dei dispositivi fisici resta da fare. [Esito del deploy](https://github.com/giovanniguasti/casaisabellabike/actions/runs/45026058610)
 
-Prossimo incarico: M4.1, verifica SEO e sitemap.
+M4.1 completata su dev. Pubblicazione e verifiche in Search Console ancora aperte.
 
 ## Riallineamento della collaborazione
 

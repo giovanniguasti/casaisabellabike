@@ -298,3 +298,29 @@ Integrato main (6be31bb) in dev (fb561b0) con cb5141c, inclusi i materiali della
 Menu «Percorsi» sulle sei pagine. In home «Scopri le passeggiate» apre percorsi.html?filter=walk nella lingua scelta. La scheda «Bicicletta e territorio» conserva il suo collegamento.
 
 Test Chromium con Playwright a 1366 px e mobile emulato touch a 390 px, IT/EN. Verificati filtro attivo, sei schede, apertura in due tocchi della 06 con traccia Leaflet e link GPX corrispondente, ritorno a «Tutti» dal menu. Risorse locali, senza tessere cartografiche esterne. Da verificare su dispositivi fisici. Nessuna pubblicazione.
+
+## M4.1 — Verifica SEO e sitemap, 12 dicembre 2026
+
+Verifica pubblica prima del rilascio su https://casaisabellabike.it. Le sei pagine rispondono con HTTP 200, hanno un H1 e non presentano noindex, X-Robots-Tag o link canonical. robots.txt e sitemap.xml rispondono con 404. La possibilità di scansione non dimostra l'indicizzazione. GitHub Pages usa main dalla radice.
+
+| Pagina | URL canonico proposto su dev | Gerarchia e metadati |
+| --- | --- | --- |
+| Home | / | H1, H2 e tre H3. Ripristinata la traduzione inglese del titolo della scheda Bicicletta e territorio. |
+| Ospitalità | /ospitalita.html | H1 e H2 sulla vita condivisa. Titolo e descrizione coerenti con il contenuto. |
+| Bicicletta | /bicicletta.html | H1 e tre H2 tematici. La descrizione specifica il territorio di Cortona. |
+| Percorsi | /percorsi.html | H1 e schede H2 generate con JavaScript. Titolo e descrizione IT/EN ora specificano passeggiate, mappe e GPX. |
+| Raccolta | /raccolta-olive.html | H1 e due H2. Metadati specifici della raccolta 2026. |
+| Contatti | /contatti.html | H1 unico. Descrizione con email e indicazioni per scrivere. |
+
+Modifiche su dev a partire da 2af9f6c. Aggiunto un canonical HTTPS assoluto in ogni HTML. La sitemap elenca gli stessi sei URL, senza duplicare index.html, lingua o filtro. Per ora la lingua è una preferenza della stessa pagina. In M4.2 rivalutare canonical, hreflang e sitemap quando le traduzioni e le schede avranno URL propri. Il dettaglio delle passeggiate oggi richiede JavaScript. robots.txt è facoltativo e serve qui a segnalare la sitemap, lasciando libera la scansione.
+
+Controlli locali in Chromium. Verificati 55 collegamenti interni nell'HTML senza JavaScript e 54 per lingua dopo il rendering, comprese le ancore. Nessuna destinazione mancante. Per ogni modalità, sei titoli e sei descrizioni distinti, un H1 per pagina, nessun salto di livello e corrispondenza tra canonical e sitemap. Verificati XML e accesso Googlebot secondo robots.txt. Nessuna operazione su Google o sul DNS.
+
+### Google Search Console dopo la pubblicazione autorizzata
+
+1. Aprire https://casaisabellabike.it/sitemap.xml e https://casaisabellabike.it/robots.txt e verificare HTTP 200 e contenuto aggiornato.
+2. In [Search Console](https://search.google.com/search-console/) selezionare la proprietà di dominio casaisabellabike.it se già verificata. Altrimenti scegliere Aggiungi proprietà, Dominio e inserire casaisabellabike.it senza protocollo. Copiare il record TXT fornito da Google nel DNS alla radice del dominio, senza sostituire i record esistenti. Attendere la propagazione, scegliere Verifica e conservare il TXT.
+3. In Sitemap inviare https://casaisabellabike.it/sitemap.xml e controllare l'esito dell'elaborazione e gli URL rilevati.
+4. In Controllo URL esaminare singolarmente https://casaisabellabike.it/, https://casaisabellabike.it/ospitalita.html e https://casaisabellabike.it/percorsi.html. Confrontare il canonical dichiarato con quello scelto da Google quando disponibile. Eseguire il test dell'URL pubblicato e controllare scansione, indicizzabilità e HTML renderizzato, in particolare le schede dei percorsi. Se necessario, richiedere l'indicizzazione e monitorare il rapporto Pagine.
+
+L'accesso ai servizi esterni e le modifiche DNS richiedono un incarico specifico.
