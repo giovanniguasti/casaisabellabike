@@ -111,3 +111,11 @@ Stato: approvato per sviluppo e anteprima su dev. La sorgente è il GPX registra
 ### GC-20261122-11 — Foto IMG_2058.JPG
 
 Cerca l'originale locale di IMG_2058.JPG e verifica coordinate GPS e ora dello scatto nei metadati. La copia allegata in chat è priva di EXIF, ma l'originale potrebbe conservarli. Usa il GPS della foto per trovare il punto più vicino lungo i segmenti della traccia 02 e calcolarne la distanza cumulativa. Se ci sono passaggi ravvicinati, usa data, ora e fuso dello scatto, se disponibili e coerenti con il GPX originale, per distinguere i passaggi. Se manca un riscontro affidabile, segnala il problema senza assegnare un punto arbitrario. Riutilizza il comportamento del percorso 01 per far apparire la foto durante il Play e selezionando il punto sul grafico. Conserva l'originale in locale e usa sul sito una copia ottimizzata senza metadati. Riporta distanza, scarto dalla traccia e anteprima in CODEX-GPT.md. Consegna su dev.
+
+## GC-20261219-12 — Parco privato e bicicletta
+
+- **Data:** 19 dicembre 2026.
+- **Stato:** OBIETTIVO APPROVATO da Giovanni; nessun incarico di implementazione.
+- **Obiettivo:** aggiungere al piano del sito, oltre alle fotografie degli appartamenti già previste in M3.1, la presentazione della possibilità di pedalare in un parco privato (M3.5).
+- **Proposte da discutere:** breve testo IT/EN nella pagina Bicicletta e territorio, eventuale richiamo in home e Ospitalità, fotografie dei percorsi e possibile mappa/GPX.
+- **Da chiarire:** caratteristiche del parco e dei percorsi, modalità di accesso per gli ospiti, eventuali limitazioni e fotografie pubblicabili. Testi e impaginazione da approvare; nessuna modifica applicativa, merge su main o pubblicazione autorizzata.
