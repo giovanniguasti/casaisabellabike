@@ -1,6 +1,6 @@
 # Casa Isabella Bike — Milestones
 
-Aggiornato: 15 novembre 2026.
+Aggiornato: 19 dicembre 2026.
 
 ## Regole e stati
 
@@ -216,6 +216,16 @@ Stato: OBIETTIVO APPROVATO da Giovanni il 7 dicembre 2026; implementazione su de
 - [x] In home affiancare a «Contattaci» il pulsante «Scopri le passeggiate», con collegamento al catalogo e filtro «Passeggiate» già attivo all’apertura.
 - [x] Mantenere «Bicicletta e territorio» raggiungibile dalla sua scheda in home.
 - [x] Verificare su desktop e mobile, in IT/EN, che dalla home si arrivi alla mappa e al link GPX in due tocchi: «Scopri le passeggiate», poi «Apri scheda».
+
+## M3.5 — Pedalare nel parco privato
+
+Stato: OBIETTIVO APPROVATO da Giovanni il 19 dicembre 2026; contenuti e modalità di accesso da concordare. Nessun incarico di implementazione o pubblicazione.
+
+- [ ] Valorizzare sul sito la possibilità di pedalare in un parco privato, come elemento distintivo di Casa Isabella Bike, nella pagina Bicicletta e territorio.
+- [ ] Concordare una breve presentazione IT/EN; valutare un richiamo nella homepage e nella pagina Ospitalità.
+- [ ] Raccogliere fotografie autentiche del parco e dei percorsi pedalabili; valutare una mappa o una traccia GPX se opportuno.
+- [ ] Confermare con Giovanni quali percorsi sono effettivamente disponibili, caratteristiche, difficoltà, modalità di accesso per gli ospiti ed eventuali limitazioni prima di descriverli pubblicamente.
+- [ ] Coordinare l'intervento con M3.1 (foto degli appartamenti); presentare testi e immagini per approvazione prima di qualsiasi pubblicazione.
 
 ## M4 — Visibilità e SEO
 
